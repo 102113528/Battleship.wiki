@@ -1,3 +1,4 @@
+
 UI ASSETS
 
 Main Menu
@@ -15,6 +16,11 @@ Main Menu
 General
 * Sound on/off
 * Music on/off
+* Submarine
+* Frigate
+* Destroyer
+* Cruiser
+* Battleship
 
 Play Mode
 * Health bar
