@@ -1,2 +1,1 @@
-Welcome to the Battleship wiki!
-![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiYl8Kk1ZjkAhVTXSsKHWLHCWEQjRx6BAgBEAQ&url=https%3A%2F%2Fwww.pinterest.es%2Fpin%2F363736107388492429%2F&psig=AOvVaw1KfXLCeO8CQs8_mk9kXLg9&ust=1566638473540134)
+https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjF9cyS1pjkAhVSb30KHV1hDQgQjRx6BAgBEAQ&url=https%3A%2F%2Fgithub.com%2Fsuraz24%2FBattleship%2Fwiki%2FAssets&psig=AOvVaw1KfXLCeO8CQs8_mk9kXLg9&ust=1566638473540134
