@@ -12,4 +12,7 @@
 
 ![](https://github.com/ivychiew/Battleship/wiki/endgamescore.png)
 4)Score board. Shows player's final score.
- 
+
+ ![](https://liveswinburneeduau-my.sharepoint.com/personal/101584958_student_swin_edu_au/_layouts/15/SkySyncRedir.aspx?Type=2&ResourceId=262156e5af4a4db082069eda7686f0c1)
+
+FlowChart
