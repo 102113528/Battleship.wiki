@@ -5,5 +5,8 @@ Main Menu
 ![](https://github.com/ivychiew/Battleship/wiki/endgamescore.png)
 Score board
 
+![](https://www.video-games-museum.com/en/screenshots/Xbox%20360/3/47751-ingame-Battleship.jpg)
+
+In-game
 
  
