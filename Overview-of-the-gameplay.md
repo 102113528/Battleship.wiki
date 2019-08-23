@@ -1,0 +1,1 @@
+Battleship is a war-themed PC game for two players in which the opponents try to guess the location of the other's various ships. By guessing the location of the opponents ship a player either hits or misses part of the ship, and once hitting all parts of the ship, the ship sinks. The style is 2D minimalist with anime themed audio.  
