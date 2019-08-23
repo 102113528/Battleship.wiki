@@ -13,5 +13,5 @@
 ![](https://github.com/ivychiew/Battleship/wiki/endgamescore.png)
 4)Score board. Shows player's final score.
 
-![](https://imgur.com/a/4onxpvJ)
+![](https://i.imgur.com/6xT7l0v.jpg)
 FlowChart
