@@ -38,15 +38,15 @@ AUDIO ASSETS
 
 
 complete list of files with detailed descriptions 
-Src
+**Src**
 They stands for generally Source code file. They contain source code files used by a variety of programming languages.
-Tmp
+**Tmp**
 It is a temporary files that is created automatically by a software program that usually serves as a backup or a cache file.
-README.md
+**README.md**
 It is used to generate the html summary we use at the bottom of the project.
-Run.sh
+**Run.sh**
 It is a shell script to install the given program. This allows to run the program
-Build.sh
+**Build.sh**
 It is a build scripts, that contains the logic that carries out 
 
 
