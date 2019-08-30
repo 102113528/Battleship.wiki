@@ -51,6 +51,6 @@ AUDIO ASSETS
 * It is a shell script to install the given program. This allows to run the program
 
 **Build.sh**
-* It is a build scripts, that contains the logic that carries out 
+* It is a build scripts, that contains the logic that carries out our build steps.  
 
 
