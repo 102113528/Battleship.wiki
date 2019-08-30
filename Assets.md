@@ -53,4 +53,8 @@ AUDIO ASSETS
 **Build.sh**
 * It is a build scripts, that contains the logic that carries out our build steps.  
 
+Battlships.exe
+Bin
+Lib
+Resources
 
