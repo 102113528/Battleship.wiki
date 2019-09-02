@@ -1,13 +1,8 @@
-Welcome to the Battleship wiki!
+Below are the team members working on this repository.
 
-Name `       ` `  ` ` ` ID
-
-Melita Janice `  `101584958
-
-Raj Negi`     `101696057
-
-Danica Gligorevic`   `102812016
-
-Nathan Roberts `   ` 102113528
-
-Mohammed Almalki `   `101061927
+| Full Name | Student ID |
+|:-------------:|:-------------:|
+| Danica Gligorevic | 102812016 |
+| Melita Janice | 101584958 |
+| Raj Negi | 101696057 |
+| Nathan Roberts | 102113528 |
