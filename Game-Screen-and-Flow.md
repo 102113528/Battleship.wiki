@@ -1,17 +1,25 @@
-![](https://camo.githubusercontent.com/05ba564d0391f54deb11b7bfb8f4355752a8aea5/68747470733a2f2f64726976652e676f6f676c652e636f6d2f75633f69643d314350545f59614676694b544e4b6b464c5447523755374d2d3568516959727353)
+Below are the accessible screens along with a flow chart of how they connect to one-another.
 
-1)Introduction. An introduction of the game. Showing title of game.
+## Loading Screen
 
-![](https://camo.githubusercontent.com/603f81dcbe209a5eb8ce20e2460e786bfe116d08/687474703a2f2f7777772e6d6f627967616d65732e636f6d2f696d616765732f73686f74732f6c2f3539373930332d626174746c65736869702d77696e646f77732d73637265656e73686f742d6d61696e2d6d656e752e706e67)
+![Loading Screen](https://imgur.com/lhI878y.png)
 
-2)Main Menu. Showing player options to start new game.
+## Main Menu Screen
 
-![](https://www.video-games-museum.com/en/screenshots/Xbox%20360/3/47751-ingame-Battleship.jpg)
+![Main Menu](https://imgur.com/WbnUDJK.png)
 
-3)In-game. If player start a new game.
+## Setup Screen
 
-![](https://github.com/ivychiew/Battleship/wiki/endgamescore.png)
-4)Score board. Shows player's final score.
+![Setup](https://imgur.com/foT9dxC.png)
 
-![](https://i.imgur.com/6xT7l0v.jpg)
-FlowChart
+## Play Screen
+
+![Playing](https://imgur.com/zhaJmMk.png)
+
+## Highscore Screen
+
+![Highscore Screen](https://imgur.com/5DQuLjx.png)
+
+## Flowchart
+
+![Flowchart](https://imgur.com/XWEwi5x.png)
