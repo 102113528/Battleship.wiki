@@ -1,14 +1,6 @@
-* **First Ship:** First ship position is not working properly. When click, ship is randomly in different position
-
-* **Second ship:** Position is not working properly. When click, ship is randomly in different position
-
-* **Third Ship:** Position is not working properly
-
-* **Fourth ship:** Position is not working properly
-
-* **Fifth ship:**
-
-1. Position is not working properly
-1. Right arrow button not working, ship does not move or rotate in the desired direction
-1. Up arrow button not working, ship does not move or rotate in the desired direction
-1. Play button occasionally doesn’t work. When pressing the play button, error displayed “Ship can’t fit on the board”
+Below are a list of bugs that need to be addressed:
+* Ship placement in **Setup** screen is incorrect.
+* Ship rotation in **Setup** screen is incorrect.
+* AI selection always sets to **Hard** difficulty, regardless of what difficulty is selected.
+* Ship is always relocated on mouse click when it should only relocate when the mouse is clicked inside the grid area.
+* **siren.wav** is unable to be located / loaded.
